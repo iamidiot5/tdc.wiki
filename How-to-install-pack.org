@@ -8,6 +8,6 @@
 
 *** Then click the windows button and "R" at the same time and the run app should show.
 
-*** Next type there %appdata%/.Minecraft/resourcepacks and paste it there.
+*** Next type there %appdata%/.minecraft/resourcepacks and paste it there.
 
 *** Now start Minecraft and the pack should be installed!
